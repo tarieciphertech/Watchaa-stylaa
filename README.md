@@ -1,27 +1,42 @@
-# Watchaa Stylaa
+# Watchaa Styla
 
-**Built to Win Ballers Club · Made in Zimbabwe**
+**Not fast fashion. Forever drip.** — Zimbabwe-rooted streetwear from the BTWBC / BTWBG movement.
 
-A responsive, editorial-style fashion storefront demo for Watchaa Stylaa. The site is intentionally built as a lightweight static page so it can be hosted on GitHub Pages without a framework or build step.
+A lightweight static site (no framework, no build step) hosted on GitHub Pages:
+https://tarieciphertech.github.io/Watchaa-stylaa/
 
 ## What's included
 
-- Premium monochrome art direction inspired by the supplied Watchaa Stylaa label.
-- Responsive desktop and mobile storefront.
-- Fashion gallery using the original JPG assets in this repository.
-- Collection filters, selected-piece drawer, and copyable enquiry list.
-- "Made in Zimbabwe" brand story and editorial sections.
+- Black / paper / red art direction with the Jamaica–Zimbabwe tricolour as a brand device
+- Masonry gallery that shows every photo in full, with filters (Looks, Bandanas, Headwear, Brand marks)
+- Full-size photo viewer (keyboard: ← → Esc)
+- "Your selection" drawer — saved in the browser, copied or sent as an enquiry message with photo links
+- SEO and sharing: Open Graph / Twitter card (`assets/og.jpg`), favicon, canonical URL, structured data
+- Accessible: skip link, visible focus, labelled controls, reduced-motion support
 
-## Run locally
+## Switch on WhatsApp / Instagram
 
-Open index.html in a browser. Product photography is loaded from this repository's main branch using GitHub's raw asset URLs.
+Open `index.html` and fill in the `CONTACT` line near the top of the `<script>`:
 
-## GitHub Pages
+```js
+const CONTACT={whatsapp:"",instagram:""};
+```
 
-In **Settings → Pages**, select **Deploy from a branch**, choose **main** and **/(root)**, then save. Once GitHub Pages finishes publishing, the demo will be available at:
+WhatsApp number = country code + number, digits only. This adds a **Send on WhatsApp** button in the selection drawer and contact buttons under *Find us*.
 
-https://tarieciphertech.github.io/Watchaa-stylaa/
+## Add or rename photos
 
-## Before using this as a live shop
+Drop the image into the repo root and add a row to the `items` list in `index.html`:
+`[number, category, "Name", width, height]` — categories are `looks`, `bandanas`, `headwear`, `brand`.
 
-This is a front-end demo, not a production checkout. Connect the brand's confirmed WhatsApp/Instagram/contact details, real product names, sizes, stock, and prices before launch. The current enquiry action copies the selected pieces into a message so the customer can send it through the brand's chosen contact channel.
+## Deploy
+
+Pushes to `main` publish automatically via `.github/workflows/deploy-pages.yml`.
+
+## Before launch
+
+This is an enquiry site, not a checkout. Add real product names, sizes and prices when they're confirmed.
+
+
+## Supplied design assets
+The approved favicon, touch icon, 512px icon and Open Graph image are supplied under `watchaa-styla-update/assets/` and referenced from the root storefront. Original JPG product photography in the repository root is unchanged.
