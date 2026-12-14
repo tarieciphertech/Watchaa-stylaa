@@ -62,7 +62,7 @@ h1 span{display:block;color:var(--red)}
 .cta:hover{background:var(--red);color:#fff;transform:translateY(-2px)}
 .cta:hover i{transform:translate(3px,3px)}
 .hero-visual{position:relative;display:grid;place-items:center;padding:clamp(24px,4vw,60px)}
-.hero-visual img{width:min(100%,520px);aspect-ratio:1126/1280;object-fit:cover;border-radius:4px;box-shadow:0 40px 90px -20px #000,0 0 0 1px var(--line);animation:float 9s ease-in-out infinite alternate}
+.hero-visual img{display:block;width:min(100%,520px);height:auto;aspect-ratio:1126/1280;object-fit:contain;border-radius:4px;box-shadow:0 40px 90px -20px #000,0 0 0 1px var(--line);animation:float 9s ease-in-out infinite alternate}
 .hero-label{position:absolute;right:clamp(10px,2vw,28px);top:50%;transform:translateY(-50%);font:800 12px var(--display);letter-spacing:.32em;text-transform:uppercase;writing-mode:vertical-rl;color:var(--mute)}
 .hero-index{position:absolute;left:var(--pad);bottom:26px;font-size:11px;letter-spacing:.18em;color:#78746c;z-index:3}
 @keyframes float{from{transform:translateY(-6px) rotate(-1deg)}to{transform:translateY(8px) rotate(.6deg)}}
