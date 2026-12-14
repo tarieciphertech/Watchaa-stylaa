@@ -189,6 +189,58 @@ footer:before{content:"";position:absolute;left:0;right:0;top:0;height:5px;backg
   .photo img,.piece,.statement-strip img{transition:none}
 }
 
+
+/* ===== refined hover + scroll interaction pass ===== */
+:root{--motion-fast:220ms;--motion-mid:420ms;--motion-slow:760ms}
+a,button{-webkit-tap-highlight-color:transparent}
+nav a{transition:color var(--motion-fast) ease}
+nav a:hover{color:var(--gold)}
+.brand{transition:color var(--motion-mid) ease,letter-spacing var(--motion-mid) var(--ease)}
+.brand:hover{color:var(--gold);letter-spacing:.015em}
+.bag-btn,.filter,.btn-ghost,.copy,.lb-btn{transition:transform var(--motion-mid) var(--ease),background var(--motion-mid) ease,color var(--motion-mid) ease,border-color var(--motion-mid) ease,box-shadow var(--motion-mid) ease}
+.bag-btn:hover,.filter:hover,.btn-ghost:hover,.copy:hover,.lb-btn:hover{transform:translateY(-3px);box-shadow:0 10px 24px #0005}
+.filter.active:hover{background:var(--paper);border-color:var(--paper);color:var(--ink)}
+.hero-visual img{transition:filter .7s var(--ease),box-shadow .7s var(--ease);backface-visibility:hidden}
+.hero-visual:hover img{filter:contrast(1.035) saturate(1.09);box-shadow:0 48px 100px -18px #000,0 0 0 1px #ffffff45}
+.hero-thumbs a{transition:transform .4s var(--ease),box-shadow .4s var(--ease),filter .4s var(--ease)}
+.hero-thumbs a:hover{transform:translateY(-7px) rotate(-1deg) scale(1.035);filter:brightness(1.12)}
+.piece{transform:translateZ(0);transform-origin:50% 60%}
+.piece-meta{transition:padding .4s var(--ease)}
+.piece:hover .piece-meta{padding-left:7px;padding-right:7px}
+.piece-name{transition:color .3s ease}
+.piece:hover .piece-name{color:var(--gold)}
+.piece-ask{transition:letter-spacing .3s ease,color .3s ease}
+.piece:hover .piece-ask{letter-spacing:.16em;color:var(--paper)}
+.photo{isolation:isolate}
+.photo:after{content:"";position:absolute;inset:0;pointer-events:none;background:linear-gradient(145deg,#ffffff16,transparent 38%,#0002);opacity:0;transition:opacity .6s var(--ease)}
+.piece:hover .photo:after{opacity:1}
+.photo img{backface-visibility:hidden;transform-origin:50% 50%}
+.add{transition:transform .4s var(--ease),background .25s ease,color .25s ease,box-shadow .4s var(--ease)}
+.add:hover{box-shadow:0 10px 28px #0009}
+.culture-image img{will-change:transform}
+.culture-image:hover img{transform:scale(1.065)}
+.culture-image:after{transition:height .35s var(--ease)}
+.culture-image:hover:after{height:9px}
+.statement-strip img{will-change:transform}
+.statement-strip img:hover{box-shadow:0 16px 30px #0004}
+.reveal{transition:opacity .9s cubic-bezier(.16,1,.3,1),transform .9s cubic-bezier(.16,1,.3,1);transform:translate3d(0,42px,0)}
+.reveal.in-view{transform:translate3d(0,0,0)}
+.piece.reveal{transform:translate3d(0,34px,0) scale(.985)}
+.piece.reveal.in-view{transform:translate3d(0,0,0) scale(1);animation:none}
+.piece.reveal.in-view:hover{transform:translate3d(0,-7px,0) scale(1.005)}
+@media(hover:none){
+  .piece:hover{transform:none;filter:none}
+  .piece:hover .photo:after{opacity:0}
+  .piece:hover .piece-meta{padding-left:2px;padding-right:2px}
+  .piece:hover .piece-name{color:var(--paper)}
+  .hero-visual:hover img{filter:none}
+}
+@media(prefers-reduced-motion:reduce){
+  .reveal,.piece.reveal,.piece.reveal.in-view,.piece.reveal.in-view:hover{opacity:1;transform:none;transition:none;animation:none}
+  .hero-visual img{animation:none;transition:none}
+  .photo:after{display:none}
+}
+
 @media(max-width:1000px){
   .grid{column-count:3}
   .hero-label{display:none}
