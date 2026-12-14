@@ -77,6 +77,49 @@ footer{border-top:3px solid var(--red)}
 @keyframes heroDrift{0%{transform:scale(1.02) translate3d(0,0,0)}100%{transform:scale(1.09) translate3d(-1.2%,1%,0)}}
 @media(max-width:650px){.hero{min-height:0}.hero-copy{padding:58px 7vw 42px}.hero-visual{min-height:440px}.section:before{top:22px;font-size:7px}.section-title{font-size:clamp(60px,14vw,90px)}.statement-mark{text-shadow:3px 3px 0 #f4f0e8}.ticker span{font-size:22px}}
 @media(prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none} .hero-visual img{animation:none}}
+
+/* IMAGE PRESENTATION — preserve the complete approved photographs */
+.photo{
+  aspect-ratio:auto;
+  min-height:0;
+  height:auto;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  background:radial-gradient(ellipse at center,#292929 0,#151515 68%,#101010 100%);
+  border:1px solid #ffffff25;
+}
+.photo img{
+  position:relative;
+  z-index:0;
+  display:block;
+  width:100%;
+  height:auto;
+  max-height:680px;
+  object-fit:contain;
+  object-position:center;
+  filter:none;
+  transform:none;
+}
+.photo:after{
+  content:none;
+}
+.piece:hover .photo img{
+  transform:scale(1.018);
+  filter:brightness(1.06);
+}
+.photo .tag{z-index:2}
+.photo .add{z-index:3}
+.bag-item img{object-fit:contain;background:#222}
+.hero-visual img{object-fit:contain;object-position:center;background:#101010}
+.hero-visual:after{
+  background:linear-gradient(90deg,#151515 0%,transparent 15%),linear-gradient(0deg,rgba(0,0,0,.38),transparent 35%);
+}
+@media(max-width:650px){
+  .photo img{max-height:560px}
+  .hero-visual img{object-fit:contain}
+}
+
 </style>
 </head>
 <body>
@@ -90,14 +133,14 @@ footer{border-top:3px solid var(--red)}
 <main>
 <section class="hero">
 <div class="hero-copy"><div class="eyebrow">BTWBC / BTWBG · Zimbabwe</div><h1>NOT FAST<br>FASHION.<span>FOREVER<br>DRIP.</span></h1><p>Streetwear for the ones who carry their own energy. Zimbabwe roots, dancehall spirit and a style that refuses to blend in.</p><a class="cta" href="#drop">Explore the streetwear <i>↘</i></a></div>
-<div class="hero-visual"><img src="https://raw.githubusercontent.com/tarieciphertech/Watchaa-stylaa/main/IMG-20261214-WA0018.jpg" alt="Watchaa Styla clothing label and brand identity" fetchpriority="high"><div class="hero-label">DARE GURU WATCHA STYLA</div></div>
+<div class="hero-visual"><img src="./IMG-20261214-WA0018.jpg" alt="Watchaa Styla clothing label and brand identity" fetchpriority="high"><div class="hero-label">DARE GURU WATCHA STYLA</div></div>
 <div class="hero-index">01 — THE MOVEMENT / ZIMBABWE</div>
 </section>
 <div class="ticker"><div class="ticker-track"><span>NOT FAST FASHION</span><b>✳</b><span>FOREVER DRIP</span><b>✳</b><span>BTWBC</span><b>✳</b><span>MADE TO STAND OUT</span><b>✳</b><span>NOT FAST FASHION</span><b>✳</b><span>FOREVER DRIP</span><b>✳</b><span>BTWBC</span><b>✳</b><span>MADE TO STAND OUT</span><b>✳</b></div></div>
 <section class="section" id="drop"><div class="section-head"><div><div class="kicker">01 / Streetwear selection</div><h2 class="section-title">THE STREET<br>DROP<span style="color:var(--red)">.</span></h2></div><p class="section-note">Explore the looks from the Watchaa Stylaa image collection. Select pieces to build an enquiry.</p></div>
 <div class="grid" id="grid"></div></section>
 <section class="statement" id="movement"><div class="statement-mark">BUILT<br>TO WIN<span>BTWBC</span></div><div class="statement-copy"><div class="kicker">02 / The movement</div><h2>More than a fit. It's a whole energy.</h2><p>Watchaa Stylaa is a Zimbabwe-rooted streetwear identity connected to the BTWBC / BTWBG movement and Zimdancehall culture. With Jamaican, Zimbabwean and UK influences in its style language, it stands for confidence, individuality and showing up in your own way.</p><p>Associated with Zimdancehall artist Jnr Spragga, the movement carries its own name, attitude and visual language.</p></div></section>
-<section class="culture"><div class="culture-image"><img src="https://raw.githubusercontent.com/tarieciphertech/Watchaa-stylaa/main/IMG-20261214-WA0037.jpg" alt="Watchaa Stylaa streetwear look" loading="lazy"></div><div class="culture-copy"><div class="eyebrow">The visual identity</div><h2>Wear the<br>movement.</h2><p>Bold graphics. Strong symbols. A street-led attitude. From graphic tees to bandanas and statement garments, Watchaa Stylaa brings its identity into every fit.</p><a class="cta" href="#drop">View the selection <i>↗</i></a></div></section>
+<section class="culture"><div class="culture-image"><img src="./IMG-20261214-WA0037.jpg" alt="Watchaa Stylaa streetwear look" loading="lazy"></div><div class="culture-copy"><div class="eyebrow">The visual identity</div><h2>Wear the<br>movement.</h2><p>Bold graphics. Strong symbols. A street-led attitude. From graphic tees to bandanas and statement garments, Watchaa Stylaa brings its identity into every fit.</p><a class="cta" href="#drop">View the selection <i>↗</i></a></div></section>
 <section class="stockist" id="find-us"><div><div class="kicker">03 / Find Watchaa Stylaa</div><h2>HARARE CBD.<br>FIND THE SPOT.</h2><p><strong>Century Mall · Table 26, Upstairs</strong><br>Harare, Zimbabwe</p></div><div><p>Ask about current drops, available sizes and delivery options.<br>Nationwide delivery in Zimbabwe; ask about international ordering.</p></div></section>
 <section class="closing"><div class="kicker">Your style. Your rules.</div><h2>DARE GURU<br><span>WATCHA STYLA.</span></h2><p>Build your selection from the current visual drop and send an enquiry for availability and pricing.</p><button class="cta" id="build">Build your selection <i>↗</i></button></section>
 </main>
@@ -105,7 +148,7 @@ footer{border-top:3px solid var(--red)}
 <div class="backdrop" id="backdrop"></div><aside class="drawer" id="drawer" aria-label="Your selected pieces" aria-hidden="true"><div class="drawer-head"><h3>Your selection</h3><button class="close" id="close" aria-label="Close">×</button></div><div class="bag-items" id="items"><p class="empty">Your selection is empty. Add a piece from the drop.</p></div><div class="drawer-foot"><button class="copy" id="copy">Copy your enquiry</button><p>This demo does not process payments. Copy your selection and share it with the brand to confirm availability, sizes and pricing.</p></div></aside><div class="toast" id="toast" role="status" aria-live="polite"></div>
 <script>
 const files=["IMG-20261214-WA0019.jpg","IMG-20261214-WA0020.jpg","IMG-20261214-WA0021.jpg","IMG-20261214-WA0022.jpg","IMG-20261214-WA0023.jpg","IMG-20261214-WA0024.jpg","IMG-20261214-WA0025.jpg","IMG-20261214-WA0026.jpg","IMG-20261214-WA0027.jpg","IMG-20261214-WA0028.jpg","IMG-20261214-WA0029.jpg","IMG-20261214-WA0030.jpg","IMG-20261214-WA0031.jpg","IMG-20261214-WA0032.jpg","IMG-20261214-WA0033.jpg","IMG-20261214-WA0034.jpg","IMG-20261214-WA0035.jpg","IMG-20261214-WA0036.jpg","IMG-20261214-WA0037.jpg"];
-const base="https://raw.githubusercontent.com/tarieciphertech/Watchaa-stylaa/main/";
+const base="./";
 const data=files.map((file,i)=>({id:i+1,file,name:"WATCHAA STYLA · LOOK "+String(i+1).padStart(2,"0")}));
 const grid=document.getElementById("grid"),selected=[],drawer=document.getElementById("drawer"),backdrop=document.getElementById("backdrop"),toast=document.getElementById("toast");
 function render(){grid.innerHTML="";data.forEach(p=>{const el=document.createElement("article");el.className="piece";el.innerHTML='<div class="photo"><img src="'+base+p.file+'" alt="'+p.name+'" loading="lazy"><span class="tag">STREETWEAR LOOK</span><button class="add" data-add="'+p.id+'" aria-label="Add '+p.name+'">+</button></div><div class="piece-meta"><div><div class="piece-name">'+p.name+'</div><div class="piece-sub">BTWBC / BTWBG · STREETWEAR</div></div><div class="piece-ask">ENQUIRE</div></div>';grid.appendChild(el)})}
