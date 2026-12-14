@@ -26,6 +26,57 @@ footer{background:#050505;padding:45px 6vw 22px}.footer-top{display:flex;justify
 @media(max-width:900px){.hero{grid-template-columns:1fr 1fr}.grid{grid-template-columns:repeat(3,1fr)}.section{padding:75px 5vw}.statement{padding:70px 6vw}.culture-copy{padding:5vw}}
 @media(max-width:650px){header{height:68px;padding:0 5vw}.brand{font-size:25px}.menu{display:block;order:-1}nav{display:none;position:absolute;top:68px;left:0;right:0;background:#090909;padding:25px 6vw 30px;border-bottom:1px solid #444;flex-direction:column;gap:22px}nav.open{display:flex}.head-right{gap:8px}.bag-btn{font-size:8px;padding:10px}.hero{grid-template-columns:1fr}.hero-copy{padding:65px 7vw 45px;min-height:440px}.hero-visual{min-height:480px}.hero-visual:after{background:linear-gradient(0deg,rgba(0,0,0,.55),transparent 50%)}h1{font-size:clamp(90px,20vw,130px)}.hero-index{left:7vw}.section{padding:68px 5vw}.section-head{align-items:flex-start;flex-direction:column}.section-note{text-align:left}.grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:27px 10px}.piece-name{font-size:17px}.piece-ask{font-size:8px}.statement{grid-template-columns:1fr;gap:40px;padding:68px 7vw}.statement-mark{font-size:clamp(90px,20vw,130px)}.culture{grid-template-columns:1fr}.culture-image{min-height:420px}.culture-copy{padding:65px 7vw}.stockist{padding:65px 7vw;align-items:flex-start;flex-direction:column}.closing{padding:75px 6vw}.closing h2{font-size:clamp(70px,16vw,110px)}.footer-top,.footer-bottom{flex-direction:column;gap:15px}.footer-bottom{align-items:flex-start}}
 @media(prefers-reduced-motion:reduce){*,*:before,*:after{scroll-behavior:auto!important;animation-duration:.01ms!important;transition-duration:.01ms!important}}
+
+/* WATCHAA STYLA — campaign art direction */
+:root{--red:#ff302e;--black:#080808;--white:#f4f0e8}
+body{background:#080808;background-image:radial-gradient(ellipse at 15% 10%,#211010 0,transparent 38%),radial-gradient(ellipse at 90% 55%,#171717 0,transparent 40%)}
+body:before{content:"";position:fixed;inset:0;pointer-events:none;z-index:80;opacity:.11;background-image:url("data:image/svg+xml,%3Csvg viewBox='0 0 180 180' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.92' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='.24'/%3E%3C/svg%3E")}
+.topline{font-size:10px;letter-spacing:.28em}
+header{border-bottom:1px solid #ffffff24}
+.brand{font-size:34px;text-shadow:3px 3px 0 #ed242b}
+.hero{min-height: min(820px,calc(100svh - 78px));background:#0a0a0a;grid-template-columns:.82fr 1.18fr}
+.hero-copy{padding-left:7vw}
+.hero-copy:after{content:"BTWBC";position:absolute;left:5vw;bottom:4%;font:900 clamp(90px,17vw,240px)/.7 var(--display);color:#ffffff08;pointer-events:none;white-space:nowrap}
+h1{font-size:clamp(88px,12vw,174px);text-shadow:5px 5px 0 #000}
+.hero-visual{min-height:650px}
+.hero-visual img{filter:contrast(1.13) saturate(.9);animation:heroDrift 20s ease-in-out infinite alternate}
+.hero-visual:before{content:"";position:absolute;z-index:1;inset:18px;border:1px solid #ffffff40;pointer-events:none}
+.hero-label{font-size:14px;color:#fff;text-shadow:0 2px 8px #000}
+.cta{box-shadow:5px 5px 0 #f4f0e8;transform:translate(0,0);transition:transform .2s,box-shadow .2s,background .2s}
+.cta:hover{transform:translate(4px,4px);box-shadow:1px 1px 0 #f4f0e8}
+.ticker{border-block:2px solid #090909}
+.ticker span{font-size:27px;letter-spacing:.13em}
+.section{position:relative}
+.section:before{content:"WS / STREET ARCHIVE";position:absolute;right:6vw;top:32px;color:#ffffff28;font:700 9px var(--body);letter-spacing:.25em}
+.section-title{font-size:clamp(58px,8vw,108px);text-shadow:3px 3px 0 #ed242b}
+.grid{gap:38px 17px}
+.photo{border:1px solid #ffffff20;isolation:isolate}
+.photo:after{content:"";position:absolute;inset:0;background:linear-gradient(145deg,transparent 50%,#0007);pointer-events:none}
+.photo img{filter:contrast(1.07) saturate(.88);transition:transform .8s cubic-bezier(.2,.75,.2,1),filter .5s}
+.piece:hover .photo img{transform:scale(1.075) rotate(-1deg);filter:contrast(1.12) saturate(1.12)}
+.tag{font-size:9px;letter-spacing:.18em}
+.add{z-index:2;transition:transform .25s,background .25s}
+.add:hover{transform:rotate(90deg) scale(1.1)}
+.piece-name{letter-spacing:.02em}
+.piece{transition:transform .35s}
+.piece:hover{transform:translateY(-5px)}
+.statement{position:relative;overflow:hidden;background:var(--red)}
+.statement:after{content:"✳";position:absolute;right:-3vw;top:-12vw;font-size:42vw;line-height:1;color:#0909090b;pointer-events:none}
+.statement-mark,.statement-copy{position:relative;z-index:1}
+.statement-mark{transform:rotate(-3deg);text-shadow:5px 5px 0 #f4f0e8}
+.culture-image:after{content:"";position:absolute;inset:15px;border:1px solid #ffffff55;pointer-events:none}
+.culture-image img{transition:transform 1.2s cubic-bezier(.2,.7,.2,1)}
+.culture-image:hover img{transform:scale(1.05)}
+.stockist{background:linear-gradient(110deg,#101010,#171010)}
+.closing{background:radial-gradient(ellipse at center,#241010 0,transparent 65%)}
+.closing h2{letter-spacing:-.055em;text-shadow:4px 4px 0 #ffffff10}
+footer{border-top:3px solid var(--red)}
+.reveal{opacity:0;transform:translateY(28px);transition:opacity .8s ease,transform .8s cubic-bezier(.2,.7,.2,1)}
+.reveal.in-view{opacity:1;transform:translateY(0)}
+.piece.reveal:nth-child(4n+2){transition-delay:.08s}.piece.reveal:nth-child(4n+3){transition-delay:.16s}.piece.reveal:nth-child(4n){transition-delay:.24s}
+@keyframes heroDrift{0%{transform:scale(1.02) translate3d(0,0,0)}100%{transform:scale(1.09) translate3d(-1.2%,1%,0)}}
+@media(max-width:650px){.hero{min-height:0}.hero-copy{padding:58px 7vw 42px}.hero-visual{min-height:440px}.section:before{top:22px;font-size:7px}.section-title{font-size:clamp(60px,14vw,90px)}.statement-mark{text-shadow:3px 3px 0 #f4f0e8}.ticker span{font-size:22px}}
+@media(prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none} .hero-visual img{animation:none}}
 </style>
 </head>
 <body>
@@ -68,5 +119,8 @@ document.getElementById("openBag").addEventListener("click",open);document.getEl
 document.getElementById("copy").addEventListener("click",async()=>{if(!selected.length){note("Choose a piece first");return}const msg="Hello Watchaa Stylaa, I'd like to enquire about these pieces:\n"+selected.map(id=>"- "+data.find(p=>p.id===id).name).join("\n")+"\nPlease share availability, sizes and pricing.";try{await navigator.clipboard.writeText(msg);note("Enquiry copied")}catch(e){note("Clipboard unavailable in this browser")}});
 document.getElementById("menu").addEventListener("click",()=>document.getElementById("nav").classList.toggle("open"));document.querySelectorAll("nav a").forEach(a=>a.addEventListener("click",()=>document.getElementById("nav").classList.remove("open")));
 document.getElementById("year").textContent=new Date().getFullYear();render();
+const revealObserver=new IntersectionObserver(entries=>entries.forEach(entry=>{if(entry.isIntersecting){entry.target.classList.add("in-view");revealObserver.unobserve(entry.target)}}),{threshold:.12});
+function activateReveals(){document.querySelectorAll(".section-head,.piece,.statement-mark,.statement-copy,.culture-image,.culture-copy,.stockist>div,.closing>*").forEach(el=>{el.classList.add("reveal");revealObserver.observe(el)})}
+activateReveals();
 </script>
 </body></html>
